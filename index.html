@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div id="header">
+        <div class="container">
+            <nav>
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+                </ul>
+                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+            </nav>
+            
+            <hr class="line">
+
+            <div class="header">
+                <section id="profile">
+                    <img src="./image.png" alt="Ayantika Metya">
+                </section>
+
+                <p class="intro">HELLO, I'M</p>
+
+                <h1>AYANTIKA METYA</h1>
+
+                <h3>CSE Student | Aspiring Frontend Developer</h3>
+
+                <p class="intro-text">
+                    I am a CSE student passionate about web development.
+                    
+                </p>
+
+                <div class="btn-container">
+                   <a href="#projects" class="btn btn-primary">View My Projects</a>
+                    <a href="./Ayantika Metya_Resume.pdf" download class="btn btn2"> Download Resume </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+
+    <div id="about">
+        <h2 class="heading">ABOUT ME</h2>
+
+                    <p>
+                        I am a Computer Science and Engineering student
+                        interested in frontend development and programming.
+                        I enjoy building websites and learning new
+                        technologies. Currently, I am improving my skills
+                        in HTML, CSS and JavaScript.
+                    </p>
+    </div>
+
+    <div id="skills">
+        <h2 class="heading">MY SKILLS</h2>
+
+                    <div class="box">
+
+                        <div class="skill">
+                            <p>HTML</p>
+                        </div>
+
+                        <div class="skill">
+                            <p>CSS</p>
+                        </div>
+
+                        <div class="skill">
+                            <p>JavaScript</p>
+                        </div>
+
+                        <div class="skill">
+                            <p>Java</p>
+                        </div>
+
+                        <div class="skill">
+                            <p>MySQL</p>
+                        </div>
+
+                        <div class="skill">
+                            <p>Git & GitHub</p>
+                        </div>
+                    </div>    
+    </div>
+
+    <div id="projects">
+        <h2 class="heading">PROJECTS</h2>
+
+                    <div class="project-container">
+
+                        <!-- PROJECT 1 -->
+                        <div class="project">
+
+                            <img src="./landing-page.png"
+                                 alt="Landing Page">
+
+                            <div class="card">
+
+                                <h3>Landing Page</h3>
+
+                                <p>
+                                    A beginner-friendly 
+                                    landing page built using HTML and CSS.
+                                </p>
+
+                                <a href="https://github.com/ayantikametya2004/landingPage" target="_blank">
+                                    GitHub
+                                </a>
+
+                                <a href="https://landing-page-tuzg-9ewwy3zwp-ayantikametya2004s-projects.vercel.app/" target="_blank">
+                                    Live Demo
+                                </a>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- PROJECT 2--> 
+                        <div class="project">
+
+                            <img src="./calculator.png"
+                                 alt="Calculator">
+
+    
+
+                            <div class="card">
+
+                                <h3>Calculator</h3>
+
+                                <p>
+                                    A simple calculator built using
+                                    HTML, CSS and JavaScript.
+                                </p>
+
+                                <a href="https://github.com/ayantikametya2004/calculator" target="_blank">
+                                    GitHub
+                                </a>
+
+                                <a href="https://calculator-gold-pi.vercel.app/" target="_blank">
+                                    Live Demo
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+    </div>
+
+    <div id="contact">
+        
+        <h1 class="sub-title">CONTACT ME</h1>
+        <p><i class="fa-solid fa-envelope"></i>ayantikametya2004@gmail.com</p>
+        <p><i class="fa-solid fa-phone"></i>+91 8918560695</p>
+        <div class="social-icons">
+            <a href="https://github.com/ayantikametya2004"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/ayantika-metya/"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+                   
+        <form id="contactForm" novalidate>
+            <input type="text" id="name" name="Name" placeholder="Your Name">
+            <small id="nameError"></small>
+            <input type="email" id="email" name="email" placeholder="Your Email">
+            <small id="emailError"></small>
+            <textarea id="message" name="Message" rows="6" placeholder="Your Message"></textarea>
+            <small id="messageError"></small>
+            <button type="Submit" class="btn btn2">Submit</button>
+            <p id="successMessage"></p>
+        </form>
+                
+    </div>
+ 
+    <footer>
+        <p> © 2026 Ayantika Metya. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+
+</body>
+</html>
